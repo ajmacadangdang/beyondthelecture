@@ -117,7 +117,7 @@ summary {padding-block:4px;}
 <div class="note"><strong>Day 4 focus:</strong> Explore a real-world example of how an instructor can use AI to prototype a student-facing learning resource, critically evaluate the output, and prepare it for use in a learning management system (LMS). Your own course implementation takes shape during the Academy's work session.</div>
 <div class="cards">
 <div class="card"><span class="kicker">01 • Identify</span><h3>Choose a learning need</h3><p>Start with a course topic or resource students find difficult. Define what students should be able to explain, practice, or apply.</p></div>
-<div class="card"><span class="kicker">02 • Prototype</span><h3>Prompt with purpose</h3><p>Use the sample veterinary NSAID prompt, or adapt the Who, What, How, Requirements structure for your discipline and course materials.</p></div>
+<div class="card"><span class="kicker">02 • Prototype</span><h3>Prompt with purpose</h3><p>Use the graduate research-writing example, or adapt the Who, What, How, Requirements structure for your discipline and course materials.</p></div>
 <div class="card"><span class="kicker">03 • Improve</span><h3>Review with people</h3><p>Try the learning object from a student's perspective. Collaborate with a colleague or instructional designer to verify accuracy, alignment, accessibility, and usability before deployment.</p></div>
 </div>
 <p class="small" style="margin-top:18px"></p><nav aria-label="Topic navigation" class="page-controls"><a class="page-control next" href="#evidence">Next: Learning Design Evidence →</a></nav></section><section aria-labelledby="evidence-heading" class="topic-page" id="evidence">
@@ -149,46 +149,49 @@ summary {padding-block:4px;}
 </ul>
 </details>
 <nav aria-label="Topic navigation" class="page-controls"><a class="page-control" href="#start">← Previous: Start Here</a><a class="page-control next" href="#prompts">Next: Prompts →</a></nav></section><section aria-labelledby="prompts-heading" class="topic-page" id="prompts"><h2 id="prompts-heading" tabindex="-1">Prompts: from idea to prototype</h2>
-<p class="lede">This example demonstrates how a faculty member might use a structured prompt to generate an interactive learning object. The topic is veterinary NSAID pharmacology, but the <strong>Who, What, How, Requirements</strong> structure can be adapted for any course. Use approved course sources and avoid restricted data.</p>
-<div class="stack"><div class="card"><div class="row"><h3>Prompt 1: NSAIDs in dogs and cats</h3><button onclick="copyText('main-prompt',this)" type="button">Copy prompt</button></div>
-<div class="prompt" id="main-prompt">Act as a veterinary pharmacology educator, instructional designer, and front-end developer.
+<p class="lede">This example uses the <strong>Who, What, How, Requirements</strong> framework from the presentation to design an interactive activity for graduate students. You can adapt the same structure to your discipline, learning outcomes, and existing course materials. Use faculty-approved sources and avoid restricted data.</p>
+<div class="note"><strong>How I used AI for this example:</strong> I used generative AI to help turn an instructional idea into the interactive <em>From Research Question to Research Paper</em> learning activity, including its layout, practice questions, feedback, and HTML prototype. I approached the result as an instructional designer, considering the learning outcomes, navigation, accessibility, and cognitive load. This is an example of an AI-assisted design process, not a substitute for a graduate writing expert's review or for accessibility and usability testing.</div>
+<div class="stack"><div class="card"><div class="row"><h3>Prompt 1: From Research Question to Research Paper</h3><button onclick="copyText('main-prompt',this)" type="button">Copy prompt</button></div>
+<div class="prompt" id="main-prompt">Act as a graduate research writing instructor, instructional designer, and front-end developer.
 
 WHO:
-First- and second-year veterinary students learning about nonsteroidal anti-inflammatory drugs (NSAIDs) in dogs and cats.
+Graduate students from different academic disciplines learning to develop and write an evidence-based research paper.
 
 WHAT:
-Create an interactive, self-paced simulation titled "NSAIDs in Dogs and Cats: Balancing Pain Relief and Patient Safety."
+Create an interactive, self-paced learning activity titled "From Research Question to Research Paper."
 
 Learning outcomes:
-1. Explain how NSAIDs reduce pain and inflammation through cyclooxygenase (COX) inhibition and altered prostaglandin synthesis.
-2. Identify potential gastrointestinal, renal, and other clinically important adverse effects.
-3. Compare relevant safety considerations for dogs and cats.
-4. Apply this knowledge to recognize patient risk factors and make appropriate clinical decisions.
+1. Recognize how to develop a focused, researchable question.
+2. Evaluate academic sources for relevance and credibility.
+3. Distinguish summarizing from synthesizing evidence across sources.
+4. Identify weaknesses in academic writing and recognize stronger revisions.
+5. Reflect on strategies to apply to their own research writing.
 
 HOW:
-Create three connected learning experiences:
+Design three connected learning experiences:
 
-1. EXPLORE THE SCIENCE
-Provide a simplified interactive COX-prostaglandin pathway. Let students toggle NSAID exposure to explore possible effects on pain, inflammation, gastrointestinal protection, and renal physiology. Clearly label the model as conceptual, not a numerical prediction, and avoid portraying all NSAIDs as identical.
+1. EXPLORE THE RESEARCH PROCESS
+Present six stages: identify a research problem, develop a research question, review literature, organize evidence, draft, and revise. Let students select each stage to read a brief explanation and a clear example. Present one stage at a time to manage cognitive load.
 
-2. APPLY TO A PATIENT
-Present two fictional cases, one involving a dog and one a cat. Provide relevant clinical findings and risk factors. Have learners select a sensible next step and explain their decision. Emphasize safety evaluation, contraindications, monitoring, and when more clinical information is needed. Do not include medication doses or prescribing instructions.
+2. PRACTICE RESEARCH WRITING
+Include three short activities: (a) compare research questions and select the most focused and researchable; (b) evaluate fictional academic sources for credibility and relevance to a particular question; and (c) compare paragraphs to identify the strongest synthesis of findings across multiple fictional sources. Have students make decisions and receive specific feedback explaining the reasoning behind each choice.
 
-3. LEARN FROM FEEDBACK
-After each choice, explain the relevant physiology and clinical reasoning, including why alternate choices are weaker. Allow retries. End with a brief reflection connecting drug action, benefit, and patient safety.
+3. EVALUATE, IMPROVE, AND REFLECT
+Show a short, intentionally flawed fictional research paragraph. Ask students to identify its weaknesses and select a stronger revision. Finish with reflection prompts about how students could apply these strategies to their own writing. Allow students to download their reflection notes if feasible.
 
 REQUIREMENTS:
-- Generate one complete, standalone HTML file with embedded CSS and JavaScript and no external libraries.
-- Keep the experience focused enough for approximately 5–10 minutes of self-paced learning.
-- Use concise explanations, an accessible glossary, responsive layout, clear navigation, visible keyboard focus, and keyboard-operable interactions.
-- Address applicable WCAG 2.1 Level AA requirements and identify what must be manually tested. Avoid drag-only tasks.
-- Include a restart control and clear, accessible feedback.
-- Use evidence-based veterinary pharmacology and current FDA animal drug guidance; distinguish species-specific concerns and approvals. Do not invent citations, indications, risks, measurements, or findings. Mark fictional cases clearly.
+- Create one complete, standalone HTML file with embedded CSS and JavaScript; use no external libraries.
+- Design for approximately 10–15 minutes of self-paced learning, using plain-language instructions and a professional, responsive layout.
+- Present content in manageable steps with clear Previous and Next buttons, visible progress, accessible feedback, and a restart option. Avoid decorative interactions that do not support the learning outcomes.
+- Address applicable WCAG 2.1 Level AA requirements: semantic headings, meaningful labels, sufficient contrast, visible keyboard focus, keyboard-operable interactions, and feedback that can be accessed with assistive technology. Identify what still requires manual testing.
+- Make all practice sources, authors, research findings, and sample passages explicitly fictional; do not invent real citations, DOIs, or quotations.
+- Explain that research-paper conventions and citation styles vary by discipline. Reinforce source verification, appropriate attribution, and institutional policies governing AI use.
+- Support student practice rather than writing their research paper for them.
 
 OUTPUT:
-1. Briefly describe the instructional design decisions.
-2. Provide the complete working HTML file and instructions to save and test it in a browser.
-3. List scientific accuracy, instructional quality, accessibility, and safety issues that require veterinary faculty review before deployment in an LMS.</div><p class="small">For other disciplines, replace the WHO, WHAT, and HOW sections while preserving the learning outcome, practice, feedback, technical, and review requirements.</p></div>
+1. Briefly explain how the activity supports the learning outcomes and manages cognitive load.
+2. Provide the complete functional HTML file and instructions for opening and testing it in a browser.
+3. List the content accuracy, usability, accessibility, and LMS deployment checks that faculty and other reviewers must perform before publishing.</div><p class="small">Adapt WHO, WHAT, HOW, and REQUIREMENTS for your learners and discipline. Replace fictional examples with validated, faculty-approved material when appropriate, and review the output before using it with students.</p></div>
 <div class="card"><div class="row"><h3>Prompt 2: Refine after human review</h3><button onclick="copyText('refine-prompt',this)" type="button">Copy refinement prompt</button></div><div class="prompt" id="refine-prompt">Review the interactive learning activity against its stated learning outcome and the faculty-approved source materials.
 
 IMPROVEMENT: [DESCRIBE ONE PRIORITY ISSUE].
